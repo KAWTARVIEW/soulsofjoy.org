@@ -1,128 +1,638 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOULS OF JOY LLC | Creative Experiences, Lifestyle &amp; Community Collective</title>
+  <meta name="description" content="Private independent creative and lifestyle collective based in Lawrenceville, Georgia, curating uplifting experiences, thoughtful goods, and community initiatives." />
+
+  <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warmIvory: '#FFFBF5',
+            softBlush: '#F7EFE6',
+            deepPlum: '#2A1829',
+            plumCard: '#382137',
+            marigold: {
+              DEFAULT: '#E07A2E',
+              light: '#F39A54',
+              dark: '#B85D19',
+            },
+            sageLeaf: '#4D7265',
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'sunlit': '0 24px 48px -12px rgba(42, 24, 41, 0.14)',
+            'marigold-glow': '0 0 36px -8px rgba(224, 122, 46, 0.38)',
+          }
+        }
+      }
+    }
+  </script>
+
   <style>
     body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
+      background-color: #FFFBF5;
+      color: #2A1829;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
     }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
+
+    .sunburst-text {
+      background: linear-gradient(135deg, #E07A2E 0%, #B85D19 45%, #4D7265 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
+
+    .arch-frame {
+      border-radius: 9999px 9999px 28px 28px;
     }
   </style>
 </head>
-<body>
+<body class="antialiased selection:bg-marigold selection:text-white">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="sticky top-0 z-50 bg-warmIvory/90 backdrop-blur-md border-b border-deepPlum/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full bg-deepPlum flex items-center justify-center text-marigold-light shadow-md group-hover:bg-marigold group-hover:text-white transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 2V4M12 20V22M4.93 4.93L6.34 6.34M17.66 17.66L19.07 19.07M2 12H4M20 12H22M4.93 19.07L6.34 17.66M17.66 6.34L19.07 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-lg sm:text-xl font-bold tracking-tight text-deepPlum leading-none">SOULS OF JOY</span>
+          <span class="block text-[10px] uppercase tracking-[0.24em] text-marigold-dark font-bold mt-1">LLC &bull; Lawrenceville, GA</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-deepPlum/80">
+        <a href="#ethos" class="hover:text-marigold transition-colors">Our Ethos</a>
+        <a href="#curations" class="hover:text-marigold transition-colors">Curations</a>
+        <a href="#studio" class="hover:text-marigold transition-colors">Studio &amp; Policy</a>
+        <a href="#connect" class="hover:text-marigold transition-colors">Connect</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:+12545054544" class="text-xs font-semibold text-deepPlum/80 hover:text-deepPlum px-3 py-2 rounded-full border border-deepPlum/15 bg-white transition-colors tabular-nums">
+          +1 (254) 505-4544
+        </a>
+        <a href="#connect" class="px-5 py-2.5 rounded-full bg-deepPlum hover:bg-marigold text-warmIvory font-semibold text-xs uppercase tracking-wider transition-all shadow-sm">
+          Say Hello
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" aria-label="Toggle Menu" class="md:hidden p-2 rounded-full border border-deepPlum/20 text-deepPlum">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-warmIvory border-b border-deepPlum/15 px-6 py-5 space-y-4">
+      <a href="#ethos" class="block text-sm font-semibold text-deepPlum hover:text-marigold">Our Ethos</a>
+      <a href="#curations" class="block text-sm font-semibold text-deepPlum hover:text-marigold">Curations &amp; Gallery</a>
+      <a href="#studio" class="block text-sm font-semibold text-deepPlum hover:text-marigold">Lawrenceville Studio &amp; Privacy</a>
+      <a href="#connect" class="block text-sm font-semibold text-deepPlum hover:text-marigold">Connect With Us</a>
+      <div class="pt-3 border-t border-deepPlum/10 flex flex-col gap-1.5 text-xs">
+        <a href="tel:+12545054544" class="font-semibold text-deepPlum">+1 (254) 505-4544</a>
+        <a href="mailto:support@soulsofjoy.org" class="font-semibold text-marigold-dark">support@soulsofjoy.org</a>
+      </div>
+    </div>
   </header>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: CENTERED EDITORIAL ARCH HERO                               -->
+    <!-- ===================================================================== -->
+    <section id="hero" class="relative pt-14 pb-20 lg:pt-20 lg:pb-28 overflow-hidden bg-warmIvory">
+      <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[680px] h-[340px] rounded-full bg-marigold/15 blur-[130px] pointer-events-none"></div>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Centered Header Copy -->
+        <div class="text-center max-w-3xl mx-auto space-y-6 mb-14">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-softBlush border border-marigold/30 text-xs font-bold uppercase tracking-[0.2em] text-marigold-dark">
+            <span class="w-2 h-2 rounded-full bg-sageLeaf"></span>
+            Private Independent &bull; Lawrenceville, Georgia
+          </div>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+          <h1 class="font-display text-4xl sm:text-6xl lg:text-[66px] font-semibold leading-[1.06] tracking-tight text-deepPlum">
+            Cultivating <span class="sunburst-text italic">Warmth, Purpose</span> &amp; Everyday Joy.
+          </h1>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
+          <p class="text-base sm:text-lg text-deepPlum/75 max-w-2xl mx-auto leading-relaxed">
+            <strong class="text-deepPlum font-semibold">SOULS OF JOY LLC</strong> is an independent creative and lifestyle enterprise in Lawrenceville, Georgia, dedicated to inspiring human connection, thoughtful initiatives, and uplifting experiences.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+            <a href="#connect" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-marigold hover:bg-marigold-dark text-white font-semibold text-xs uppercase tracking-wider transition-all shadow-md hover:shadow-marigold-glow">
+              Reach Our Desk
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <button type="button" id="hero-copy-btn" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-deepPlum/20 bg-white hover:border-marigold text-deepPlum font-semibold text-xs transition-colors">
+              <i data-lucide="copy" class="w-3.5 h-3.5 text-marigold"></i>
+              <span>support@soulsofjoy.org</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Three-Column Editorial Arch Showcase -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end">
+          
+          <!-- Left Arch -->
+          <div class="md:col-span-3 hidden md:block">
+            <div class="arch-frame overflow-hidden border border-deepPlum/15 shadow-sunlit h-72 relative group cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85" data-caption="Community Connection &amp; Shared Joy">
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=85" alt="Friends smiling and connecting outdoors at golden hour" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-deepPlum/75 via-transparent to-transparent"></div>
+              <span class="absolute bottom-4 left-5 right-5 text-warmIvory font-display text-lg font-medium">Human Connection</span>
+            </div>
+          </div>
+
+          <!-- Center Grand Arch -->
+          <div class="md:col-span-6">
+            <div class="arch-frame overflow-hidden border-2 border-marigold/35 shadow-sunlit h-[380px] sm:h-[430px] relative group cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1400&q=85" data-caption="SOULS OF JOY LLC — Warm Gatherings &amp; Creative Studio">
+              <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1100&q=85" alt="Warm sunlit creative gathering and inspiring atmosphere" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-deepPlum/85 via-deepPlum/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6 text-center text-warmIvory">
+                <span class="text-[11px] uppercase tracking-[0.24em] text-marigold-light font-bold block">Registered Headquarters</span>
+                <p class="font-display text-xl sm:text-2xl font-semibold mt-1">113 S Perry St Ste 206, Lawrenceville, GA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Arch -->
+          <div class="md:col-span-3 hidden md:block">
+            <div class="arch-frame overflow-hidden border border-deepPlum/15 shadow-sunlit h-72 relative group cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1200&q=85" data-caption="Artisanal Aesthetics &amp; Mindful Living">
+              <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=85" alt="Warm creative workspace and artisanal design objects" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-deepPlum/75 via-transparent to-transparent"></div>
+              <span class="absolute bottom-4 left-5 right-5 text-warmIvory font-display text-lg font-medium">Mindful Craft</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: INTERACTIVE ETHOS & PILLAR CAROUSEL / TABS                 -->
+    <!-- ===================================================================== -->
+    <section id="ethos" class="py-20 bg-softBlush border-y border-deepPlum/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-sageLeaf font-bold">01 / Guiding Philosophy</span>
+            <h2 class="font-display text-3xl sm:text-5xl font-semibold text-deepPlum mt-1">
+              What Moves Souls of Joy
+            </h2>
+          </div>
+          <!-- Pill Switcher Controls -->
+          <div class="inline-flex p-1.5 rounded-full bg-white border border-deepPlum/15 shadow-sm">
+            <button type="button" data-slide="0" class="pillar-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-deepPlum text-warmIvory transition-all">Community</button>
+            <button type="button" data-slide="1" class="pillar-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider text-deepPlum/70 hover:text-deepPlum transition-all">Creativity</button>
+            <button type="button" data-slide="2" class="pillar-pill px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider text-deepPlum/70 hover:text-deepPlum transition-all">Wellbeing</button>
+          </div>
+        </div>
+
+        <!-- Horizontal Feature Showcase Card -->
+        <div class="rounded-3xl bg-white border border-deepPlum/10 shadow-sunlit overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-6 h-72 sm:h-96 lg:h-auto overflow-hidden">
+            <img id="pillar-image" src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1000&q=85" alt="Community gathering and joyful celebration" class="w-full h-full object-cover transition-all duration-500">
+          </div>
+          <div class="lg:col-span-6 p-8 sm:p-12 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <span id="pillar-badge" class="inline-block px-3.5 py-1 rounded-full bg-marigold/15 text-marigold-dark text-xs font-bold uppercase tracking-wider">Pillar I &bull; Meaningful Connection</span>
+              <h3 id="pillar-title" class="font-display text-3xl sm:text-4xl font-semibold text-deepPlum">
+                Bringing People Together Through Shared Moments
+              </h3>
+              <p id="pillar-text" class="text-deepPlum/75 text-sm sm:text-base leading-relaxed">
+                We believe lasting fulfillment grows out of genuine relationships. From local Lawrenceville initiatives to collaborative creative projects, SOULS OF JOY LLC champions spaces where individuals feel welcomed, valued, and inspired.
+              </p>
+            </div>
+            <div class="pt-6 border-t border-deepPlum/10 flex items-center justify-between text-xs font-semibold text-sageLeaf">
+              <span>SOULS OF JOY LLC &bull; Gwinnett County, GA</span>
+              <span id="pillar-counter">01 / 03</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: VISUAL CURATIONS GALLERY (LIGHTBOX ENABLED)                -->
+    <!-- ===================================================================== -->
+    <section id="curations" class="py-20 bg-warmIvory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs uppercase tracking-[0.25em] text-marigold-dark font-bold">02 / Visual Journal</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-semibold text-deepPlum mt-1">
+            Curated Moments &amp; Inspiration
+          </h2>
+          <p class="text-deepPlum/70 text-sm sm:text-base mt-2">
+            Select any frame below to view in full screen.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Frame 1 -->
+          <div class="group rounded-3xl overflow-hidden bg-white border border-deepPlum/10 shadow-sm hover:shadow-sunlit transition-all cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=85" data-caption="Collaborative Table &amp; Hospitality">
+            <div class="h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=85" alt="Warm group gathering around wooden table" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-6">
+              <span class="text-[10px] uppercase tracking-widest text-marigold-dark font-bold">Hospitality</span>
+              <h3 class="font-display text-xl font-semibold text-deepPlum mt-1">Warmth at Every Table</h3>
+              <p class="text-xs text-deepPlum/70 mt-1.5">Thoughtful gatherings designed to foster authentic conversation and encouragement.</p>
+            </div>
+          </div>
+
+          <!-- Frame 2 -->
+          <div class="group rounded-3xl overflow-hidden bg-white border border-deepPlum/10 shadow-sm hover:shadow-sunlit transition-all cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1455849318743-b2233052fcff?auto=format&fit=crop&w=1200&q=85" data-caption="Purposeful Projects &amp; Creative Expression">
+            <div class="h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1455849318743-b2233052fcff?auto=format&fit=crop&w=800&q=85" alt="Creative passion and expressive design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-6">
+              <span class="text-[10px] uppercase tracking-widest text-sageLeaf font-bold">Expression</span>
+              <h3 class="font-display text-xl font-semibold text-deepPlum mt-1">Led by Passion &amp; Craft</h3>
+              <p class="text-xs text-deepPlum/70 mt-1.5">Supporting independent ventures and creative concepts that uplift everyday life.</p>
+            </div>
+          </div>
+
+          <!-- Frame 3 -->
+          <div class="group rounded-3xl overflow-hidden bg-white border border-deepPlum/10 shadow-sm hover:shadow-sunlit transition-all cursor-pointer lightbox-open" data-img="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=85" data-caption="Balance, Serenity &amp; Personal Renewal">
+            <div class="h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=85" alt="Peaceful sunrise mindfulness and serenity" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-6">
+              <span class="text-[10px] uppercase tracking-widest text-marigold-dark font-bold">Renewal</span>
+              <h3 class="font-display text-xl font-semibold text-deepPlum mt-1">Spaces for Stillness &amp; Joy</h3>
+              <p class="text-xs text-deepPlum/70 mt-1.5">Encouraging mindful balance, gratitude, and personal flourishing across communities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: LAWRENCEVILLE STUDIO & PRIVACY DISCLOSURE                  -->
+    <!-- ===================================================================== -->
+    <section id="studio" class="py-20 bg-deepPlum text-warmIvory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Organizational Profile -->
+          <div class="lg:col-span-5 space-y-6">
+            <span class="text-xs uppercase tracking-[0.25em] text-marigold-light font-bold block">03 / Organizational Profile</span>
+            <h2 class="font-display text-3xl sm:text-5xl font-semibold text-white leading-tight">
+              Rooted in Lawrenceville, Georgia.
+            </h2>
+            <p class="text-sm sm:text-base text-warmIvory/75 leading-relaxed">
+              SOULS OF JOY LLC operates as a private independent establishment in historic downtown Lawrenceville, committed to transparency, community goodwill, and responsive stewardship.
+            </p>
+
+            <div class="p-6 rounded-2xl bg-plumCard border border-white/10 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <i data-lucide="map-pin" class="w-5 h-5 text-marigold-light shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-warmIvory/60 block">Registered Office</span>
+                  <p class="text-sm font-semibold text-white mt-0.5">113 S Perry St Ste 206<br>Lawrenceville, GA 30046-4811, United States</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5 pt-3 border-t border-white/10">
+                <i data-lucide="award" class="w-5 h-5 text-marigold-light shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-warmIvory/60 block">Entity Status</span>
+                  <p class="text-sm font-semibold text-white mt-0.5">Private Independent Limited Liability Company</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Accordion (Includes Undated Privacy Policy) -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="rounded-2xl bg-plumCard border border-white/10 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                <span class="font-display text-xl font-semibold text-white">Our Mission &amp; Community Focus</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-marigold-light transition-transform"></i>
+              </button>
+              <div class="faq-body px-6 pb-6 text-sm text-warmIvory/80 leading-relaxed">
+                SOULS OF JOY LLC focuses on creative endeavors, lifestyle initiatives, and community-centered experiences designed to bring encouragement, connection, and positive energy to partners and neighbors alike.
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-plumCard border border-white/10 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                <span class="font-display text-xl font-semibold text-white">Direct Correspondence &amp; Collaborations</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-marigold-light transition-transform"></i>
+              </button>
+              <div class="faq-body hidden px-6 pb-6 text-sm text-warmIvory/80 leading-relaxed">
+                Whether you are reaching out regarding creative partnerships, local Lawrenceville initiatives, or administrative verification, our team responds directly via <span class="text-marigold-light">support@soulsofjoy.org</span> or by phone at <span class="text-white">+1 (254) 505-4544</span>.
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-plumCard border border-white/10 overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4">
+                <span class="font-display text-xl font-semibold text-white">Privacy Policy &amp; Data Protection</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-marigold-light transition-transform"></i>
+              </button>
+              <div class="faq-body hidden px-6 pb-6 text-sm text-warmIvory/80 leading-relaxed space-y-2">
+                <p>
+                  <strong>Information We Collect:</strong> SOULS OF JOY LLC collects only the personal contact information (such as your name, email address, and message content) that you voluntarily provide when contacting us.
+                </p>
+                <p>
+                  <strong>How We Use Your Information:</strong> Information submitted to us is used strictly to reply to your inquiry, coordinate requested services or collaborations, and maintain accurate business records. We never sell, rent, or trade your personal information to third parties.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: WARM EDITORIAL CONTACT & INQUIRY                           -->
+    <!-- ===================================================================== -->
+    <section id="connect" class="py-20 bg-softBlush">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Direct Contact Cards -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs uppercase tracking-[0.25em] text-marigold-dark font-bold">04 / Get In Touch</span>
+              <h2 class="font-display text-3xl sm:text-5xl font-semibold text-deepPlum mt-1">
+                Let’s Connect.
+              </h2>
+              <p class="text-deepPlum/75 text-sm sm:text-base mt-3 leading-relaxed">
+                Have a question, collaboration idea, or administrative inquiry? Reach out directly to SOULS OF JOY LLC.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-5 rounded-2xl bg-white border border-deepPlum/10 shadow-sm flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-11 h-11 rounded-full bg-marigold/15 text-marigold-dark flex items-center justify-center shrink-0">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <span class="text-[10px] uppercase tracking-wider text-deepPlum/60 font-bold block">Email Support</span>
+                    <a href="mailto:support@soulsofjoy.org" class="text-deepPlum font-semibold text-sm hover:text-marigold-dark break-all">
+                      support@soulsofjoy.org
+                    </a>
+                  </div>
+                </div>
+                <button type="button" id="copy-email-btn" title="Copy Email" class="p-2.5 rounded-full border border-deepPlum/15 hover:border-marigold text-deepPlum/70 hover:text-marigold-dark transition-colors">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-white border border-deepPlum/10 shadow-sm flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-full bg-sageLeaf/15 text-sageLeaf flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-deepPlum/60 font-bold block">Direct Phone</span>
+                  <a href="tel:+12545054544" class="text-deepPlum font-semibold text-base hover:text-marigold-dark tabular-nums">
+                    +1 (254) 505-4544
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Message Form -->
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-white border border-deepPlum/10 p-8 sm:p-10 shadow-sunlit">
+              <h3 class="font-display text-2xl sm:text-3xl font-semibold text-deepPlum mb-1">Send a Note</h3>
+              <p class="text-xs text-deepPlum/60 mb-6">Addressed to SOULS OF JOY LLC &bull; Lawrenceville, GA</p>
+
+              <form id="joy-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="user-name" class="block text-xs font-bold uppercase tracking-wider text-deepPlum/75 mb-1.5">Your Name *</label>
+                    <input type="text" id="user-name" required placeholder="e.g., Maya Lin" class="w-full px-4 py-3 rounded-xl bg-warmIvory border border-deepPlum/15 text-deepPlum text-sm placeholder-deepPlum/35 focus:outline-none focus:border-marigold">
+                  </div>
+                  <div>
+                    <label for="user-email" class="block text-xs font-bold uppercase tracking-wider text-deepPlum/75 mb-1.5">Email Address *</label>
+                    <input type="email" id="user-email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-warmIvory border border-deepPlum/15 text-deepPlum text-sm placeholder-deepPlum/35 focus:outline-none focus:border-marigold">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="user-message" class="block text-xs font-bold uppercase tracking-wider text-deepPlum/75 mb-1.5">How Can We Help? *</label>
+                  <textarea id="user-message" rows="4" required placeholder="Share your thoughts, inquiry, or collaboration details..." class="w-full px-4 py-3 rounded-xl bg-warmIvory border border-deepPlum/15 text-deepPlum text-sm placeholder-deepPlum/35 focus:outline-none focus:border-marigold"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-full bg-deepPlum hover:bg-marigold text-warmIvory font-semibold text-xs uppercase tracking-widest transition-all shadow-md flex items-center justify-center gap-2">
+                  <span>Send Message</span>
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+              </form>
+
+              <!-- Success Confirmation -->
+              <div id="joy-success" class="hidden text-center py-8 space-y-3">
+                <div class="w-12 h-12 rounded-full bg-sageLeaf/20 text-sageLeaf flex items-center justify-center mx-auto">
+                  <i data-lucide="check" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-display text-2xl font-semibold text-deepPlum">Message Ready to Send</h4>
+                <p class="text-xs text-deepPlum/75 max-w-sm mx-auto">
+                  Thank you, <span id="joy-confirm-name" class="font-bold text-deepPlum"></span>. Your note has been prepared for <span class="text-marigold-dark font-semibold">support@soulsofjoy.org</span>.
+                </p>
+                <div class="pt-2">
+                  <a id="joy-mailto" href="mailto:support@soulsofjoy.org" class="px-6 py-2.5 rounded-full bg-marigold text-white text-xs font-semibold uppercase tracking-wider inline-block">
+                    Open Email App
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-deepPlum text-warmIvory/75 py-12 text-xs border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-display text-xl font-semibold text-white block">SOULS OF JOY LLC</span>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-marigold-light block mt-1">Private Independent &bull; Lawrenceville, Georgia</span>
+        </div>
+        <div class="text-center md:text-right space-y-1">
+          <p>113 S Perry St Ste 206, Lawrenceville, GA 30046-4811, United States</p>
+          <p>
+            Email: <a href="mailto:support@soulsofjoy.org" class="text-marigold-light hover:underline">support@soulsofjoy.org</a>
+            &nbsp;|&nbsp;
+            Phone: <a href="tel:+12545054544" class="text-white hover:underline tabular-nums">+1 (254) 505-4544</a>
+          </p>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-warmIvory/50">
+        <p>&copy; <span id="year-now"></span> SOULS OF JOY LLC. All Rights Reserved.</p>
+        <p>Lawrenceville, Georgia &bull; United States</p>
+      </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
   </footer>
 
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-deepPlum/95 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full">
+      <button type="button" id="lightbox-close" aria-label="Close" class="absolute -top-12 right-0 text-white hover:text-marigold-light p-2">
+        <i data-lucide="x" class="w-8 h-8"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Expanded View" class="w-full max-h-[80vh] object-contain rounded-2xl border border-marigold/40">
+      <p id="lightbox-caption" class="text-white text-center font-display text-2xl mt-4"></p>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="copy-toast" class="hidden fixed bottom-6 right-6 z-50 px-5 py-3 rounded-full bg-deepPlum border border-marigold text-warmIvory text-xs font-semibold uppercase tracking-wider shadow-lg">
+    Copied: support@soulsofjoy.org
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    lucide.createIcons();
+    document.getElementById('year-now').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    menuToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+    mobileDrawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
+
+    // Ethos Interactive Pill Switcher
+    const slides = [
+      {
+        badge: 'Pillar I • Meaningful Connection',
+        title: 'Bringing People Together Through Shared Moments',
+        text: 'We believe lasting fulfillment grows out of genuine relationships. From local Lawrenceville initiatives to collaborative creative projects, SOULS OF JOY LLC champions spaces where individuals feel welcomed, valued, and inspired.',
+        img: 'https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1000&q=85',
+        counter: '01 / 03'
+      },
+      {
+        badge: 'Pillar II • Creative Endeavors',
+        title: 'Thoughtful Storytelling & Inspiring Concepts',
+        text: 'Creativity bridges imagination and everyday joy. We cultivate original concepts, uplifting media, and expressive projects crafted with warmth, sincerity, and attention to detail.',
+        img: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85',
+        counter: '02 / 03'
+      },
+      {
+        badge: 'Pillar III • Everyday Wellbeing',
+        title: 'Encouraging Gratitude, Balance & Renewal',
+        text: 'Joy flourishes when life is lived with intention. Our initiatives highlight restorative habits, positive community engagement, and practical ways to celebrate meaningful milestones.',
+        img: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=85',
+        counter: '03 / 03'
+      }
+    ];
+
+    const pills = document.querySelectorAll('.pillar-pill');
+    const pillarImg = document.getElementById('pillar-image');
+    const pillarBadge = document.getElementById('pillar-badge');
+    const pillarTitle = document.getElementById('pillar-title');
+    const pillarText = document.getElementById('pillar-text');
+    const pillarCounter = document.getElementById('pillar-counter');
+
+    pills.forEach((pill, i) => {
+      pill.addEventListener('click', () => {
+        pills.forEach(p => {
+          p.classList.remove('bg-deepPlum', 'text-warmIvory');
+          p.classList.add('text-deepPlum/70');
+        });
+        pill.classList.remove('text-deepPlum/70');
+        pill.classList.add('bg-deepPlum', 'text-warmIvory');
+
+        pillarImg.src = slides[i].img;
+        pillarBadge.textContent = slides[i].badge;
+        pillarTitle.textContent = slides[i].title;
+        pillarText.textContent = slides[i].text;
+        pillarCounter.textContent = slides[i].counter;
+      });
+    });
+
+    // Studio & Privacy Accordion
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const body = btn.nextElementSibling;
+        const icon = btn.querySelector('i');
+        const opening = body.classList.contains('hidden');
+        body.classList.toggle('hidden');
+        icon.style.transform = opening ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+    });
+
+    // Lightbox Gallery
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.lightbox-open').forEach(el => {
+      el.addEventListener('click', () => {
+        lightboxImg.src = el.dataset.img;
+        lightboxCaption.textContent = el.dataset.caption;
+        lightboxModal.classList.remove('hidden');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightboxModal.classList.add('hidden'));
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) lightboxModal.classList.add('hidden');
+    });
+
+    // Copy Email Toast
+    const toast = document.getElementById('copy-toast');
+    const triggerCopy = () => {
+      navigator.clipboard.writeText('support@soulsofjoy.org').then(() => {
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2400);
+      });
+    };
+    document.getElementById('copy-email-btn').addEventListener('click', triggerCopy);
+    document.getElementById('hero-copy-btn').addEventListener('click', triggerCopy);
+
+    // Contact Form Submission
+    const joyForm = document.getElementById('joy-form');
+    const joySuccess = document.getElementById('joy-success');
+    const joyConfirmName = document.getElementById('joy-confirm-name');
+    const joyMailto = document.getElementById('joy-mailto');
+
+    joyForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('user-name').value.trim();
+      const email = document.getElementById('user-email').value.trim();
+      const msg = document.getElementById('user-message').value.trim();
+
+      joyConfirmName.textContent = name;
+      const subject = encodeURIComponent(`Hello from ${name} — SOULS OF JOY LLC`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
+      joyMailto.href = `mailto:support@soulsofjoy.org?subject=${subject}&body=${body}`;
+
+      joyForm.classList.add('hidden');
+      joySuccess.classList.remove('hidden');
+    });
+  </script>
 </body>
 </html>
